@@ -1,0 +1,20 @@
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner s=new Scanner (System.in);
+		int n= s.nextInt();
+		int o=0;
+		while(n!=1) {
+			if(n%2==0) {
+				o=n/2;
+			}
+			else {
+				o=n*3+1;
+			}
+			n=o;
+			System.out.println(o);
+		}
+
+	}
+}
